@@ -1,21 +1,32 @@
- As a mini-project with Digital Egypt Pioneers Initiative - DEPI , I explored a fascinating movie dataset to uncover insights about what drives a movie's success.
+# Movie Success Analysis
 
-Highlights:
+What makes a movie profitable? An exploratory analysis of a movie dataset (budget, revenue, votes, popularity, genres, cast and production companies), done as a mini-project in the Digital Egypt Pioneers Initiative (DEPI).
 
-Top Performers: Identified the top 10 production companies by total net profit.
+## Questions answered
 
-Audience and Profitability: Explored how audience votes and popularity relate to profitability.
+- **Top performers:** the 10 production companies with the highest total net profit
+- **Audience vs. profit:** how vote counts and popularity relate to profitability
+- **Genres:** the most-produced and the highest-grossing genres
+- **Cast:** which actors appear most often in profitable movies
 
-Genres: Analyzed the most produced and highest-grossing genres.
+## Files
 
-Actor Impact: Investigated which actors contribute most to profitable movies.
+| File | Contents |
+|---|---|
+| `Data_Cleaning_WithPandas_Bonus1.ipynb` | Cleaning, feature engineering (net profit) and visualisations |
+| `data.csv` | Cleaned dataset |
+| `Movies_mini_Project_Notebook.pdf` | Exported notebook with all charts |
+| `Power_point.pptx` | Presentation of the findings |
 
+## Run it
 
-Tools Used:
+```bash
+pip install pandas numpy matplotlib seaborn plotly jupyter
+jupyter notebook Data_Cleaning_WithPandas_Bonus1.ipynb
+```
 
-🔹 SQL for querying and creating views
-🔹 Python with Pandas, Matplotlib, and Seaborn for data analysis and visualization
+The SQL part expects a local SQL Server database; set `DB_USER` and `DB_PASSWORD` as environment variables before running those cells.
 
-What I Learned:
+## Tech stack
 
-This was my first-ever project of this kind, and it was a rewarding experience! I learned how to handle interconnected datasets, create insightful visualizations, and derive meaningful conclusions.
+Python · pandas · Matplotlib · seaborn · Plotly · SQL Server
